@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MowNow</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e9f5ec;
+            color: #1b4d3e;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        header {
+            background-color: #1b4d3e;
+            color: white;
+            padding: 1rem 0;
+        }
+        main {
+            padding: 2rem;
+        }
+        .cta {
+            background-color: #3fa34d;
+            color: white;
+            padding: 1rem 2rem;
+            margin-top: 2rem;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.2rem;
+            cursor: pointer;
+        }
+        .cta:hover {
+            background-color: #348f3d;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to MowNow</h1>
+        <p>On-demand lawn care made easy.</p>
+    </header>
+    <main>
+        <h2>Your Lawn. On Your Time.</h2>
+        <p>Book a one-time mow or set up a recurring schedule with trusted local providers.</p>
+        <button class="cta">Get Started</button>
+    </main>
+</body>
+</html>
